@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="es-GT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ruta Fortaleza | Sistema de distribución, inventario y envíos</title>
+  <meta name="description" content="Ruta Fortaleza controla los envíos con piloto, el inventario por bodega, los cobros y la facturación de su distribuidora en Guatemala. Funciona desde el navegador.">
+  <meta name="theme-color" content="#0f766e">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_GT">
+  <meta property="og:site_name" content="Ruta Fortaleza">
+  <meta property="og:title" content="Ruta Fortaleza: del pedido a la factura, sin perder una caja">
+  <meta property="og:description" content="Envíos con piloto, inventario por bodega, cobros y facturación para distribuidoras y mayoristas de Guatemala.">
+  <script>document.documentElement.classList.add("js");</script>
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+  <link rel="stylesheet" href="estilos.css">
+  <script src="sitio.js" defer></script>
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <header class="encabezado" id="encabezado">
+    <div class="contenedor encabezado__fila">
+      <a class="marca" href="#inicio" aria-label="Ruta Fortaleza, inicio">
+        <img src="img/logo.svg" alt="" width="36" height="36">
+        <span class="marca__nombre">Ruta Fortaleza</span>
+      </a>
+      <button class="menu-boton" id="menu-boton" type="button" aria-expanded="false" aria-controls="menu">
+        <span class="menu-boton__barras" aria-hidden="true"></span>
+        <span class="solo-lectores">Menú</span>
+      </button>
+      <nav class="menu" id="menu" aria-label="Principal">
+        <ul class="menu__lista">
+          <li><a href="#problemas">Problemas</a></li>
+          <li><a href="#funciones">Funciones</a></li>
+          <li><a href="#como-funciona">Cómo funciona</a></li>
+          <li><a href="#para-quien">Para quién</a></li>
+          <li><a href="#implementacion">Implementación</a></li>
+          <li><a href="#preguntas">Preguntas</a></li>
+        </ul>
+        <a class="boton boton--primario boton--chico" href="#contacto">Solicitar demostración</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <!-- 2. Portada -->
+    <section class="portada" id="inicio" aria-labelledby="titulo-portada">
+      <div class="contenedor portada__rejilla">
+        <div class="portada__texto">
+          <p class="etiqueta">Para distribuidoras y mayoristas de Guatemala</p>
+          <h1 id="titulo-portada">Del pedido a la factura, sin perder una caja.</h1>
+          <p class="portada__sub">Ruta Fortaleza lleva el control de los envíos con piloto, el inventario por bodega, los cobros a clientes y la preparación de la facturación. Se usa desde el navegador, en celular o computadora.</p>
+          <div class="botones">
+            <a class="boton boton--primario" href="#contacto">Solicitar demostración</a>
+            <a class="boton boton--secundario" href="#funciones">Ver funciones</a>
+          </div>
+        </div>
+
+        <div class="maqueta" role="img" aria-label="Maqueta ilustrativa del sistema: indicadores de entregado hoy, por cobrar, vencido y en ruta, y una lista de envíos con su estado. Los datos son de ejemplo.">
+          <div class="maqueta__barra" aria-hidden="true"><span></span><span></span><span></span><b>Inicio</b></div>
+          <div class="maqueta__cuerpo" aria-hidden="true">
+            <div class="indicadores">
+              <div class="indicador"><span class="indicador__nombre">Entregado hoy</span><span class="indicador__valor">Q 0,000</span></div>
+              <div class="indicador"><span class="indicador__nombre">Por cobrar</span><span class="indicador__valor">Q 0,000</span></div>
+              <div class="indicador indicador--alerta"><span class="indicador__nombre">Vencido</span><span class="indicador__valor">Q 0,000</span></div>
+              <div class="indicador"><span class="indicador__nombre">En ruta</span><span class="indicador__valor">0 envíos</span></div>
+            </div>
+            <ul class="lista-envios">
+              <li><span class="env__id">Envío 0001</span><span class="env__cliente">Cliente de ejemplo A</span><span class="estado estado--verde">Entregado</span></li>
+              <li><span class="env__id">Envío 0002</span><span class="env__cliente">Cliente de ejemplo B</span><span class="estado estado--amarillo">En ruta</span></li>
+              <li><span class="env__id">Envío 0003</span><span class="env__cliente">Cliente de ejemplo C</span><span class="estado estado--azul">Pendiente</span></li>
+              <li><span class="env__id">Envío 0004</span><span class="env__cliente">Cliente de ejemplo D</span><span class="estado estado--naranja">Entrega parcial</span></li>
+              <li><span class="env__id">Envío 0005</span><span class="env__cliente">Cliente de ejemplo E</span><span class="estado estado--rojo">Rechazado</span></li>
+            </ul>
+            <p class="maqueta__nota">Maqueta con datos de ejemplo.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Problemas -->
+    <section class="seccion" id="problemas" aria-labelledby="titulo-problemas">
+      <div class="contenedor">
+        <header class="seccion__cabecera">
+          <h2 id="titulo-problemas">Lo que suele fallar en una distribuidora</h2>
+          <p>Estos problemas aparecen cuando los envíos, el inventario y los cobros se llevan en cuadernos, hojas sueltas o en la memoria de cada persona.</p>
+        </header>
+        <ul class="rejilla rejilla--3 revelar-grupo">
+          <li class="tarjeta revelar">
+            <h3>Mercadería que sale sin control</h3>
+            <p>Se carga el camión sin un conteo firmado y después nadie sabe qué salió realmente de la bodega.</p>
+          </li>
+          <li class="tarjeta revelar">
+            <h3>Faltantes del piloto</h3>
+            <p>Regresa menos de lo esperado y no queda claro qué se entregó, qué se dañó y qué falta.</p>
+          </li>
+          <li class="tarjeta revelar">
+            <h3>Cobros que no se registran</h3>
+            <p>El dinero se recibe en la calle y se pierde el rastro de quién pagó, cuánto y con qué documento.</p>
+          </li>
+          <li class="tarjeta revelar">
+            <h3>Facturar a mano</h3>
+            <p>Copiar cada entrega a la herramienta de facturación toma tiempo y es fácil facturar dos veces o dejar algo sin facturar.</p>
+          </li>
+          <li class="tarjeta revelar">
+            <h3>No saber cuánto hay en cada bodega</h3>
+            <p>Sin existencias al día se vende mercadería que no hay y se compra lo que ya sobra.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 4. Funciones -->
+    <section class="seccion seccion--alt" id="funciones" aria-labelledby="titulo-funciones">
+      <div class="contenedor">
+        <header class="seccion__cabecera">
+          <h2 id="titulo-funciones">Funciones</h2>
+          <p>Todo lo que se describe aquí ya está en el sistema.</p>
+        </header>
+        <div class="rejilla rejilla--3 revelar-grupo">
+          <article class="tarjeta tarjeta--funcion revelar">
+            <h3>Envíos con piloto</h3>
+            <ul>
+              <li>Reserva de mercadería al crear el envío.</li>
+              <li>Conteo con firma digital en pantalla antes de salir.</li>
+              <li>Despacho a la bodega de tránsito del piloto.</li>
+              <li>Entrega total, parcial o rechazo.</li>
+              <li>Liquidación de lo no entregado: mercadería buena, dañada o faltante cobrado al piloto.</li>
+              <li>Entregas directas, sin piloto.</li>
+              <li>Duplicar un envío.</li>
+              <li>Impresión en ticket de 80 mm y en media carta, con el total en letras.</li>
+            </ul>
+          </article>
+          <article class="tarjeta tarjeta--funcion revelar">
+            <h3>Captura rápida</h3>
+            <ul>
+              <li>“Lo de siempre”: el último pedido del cliente y sus productos más frecuentes.</li>
+              <li>Captura con el teclado: Enter pasa de producto a cantidad y a la línea siguiente.</li>
+              <li>Filtro por categoría en cada línea.</li>
+              <li>La misma mercadería no se repite en dos líneas.</li>
+            </ul>
+          </article>
+          <article class="tarjeta tarjeta--funcion revelar">
+            <h3>Inventario</h3>
+            <ul>
+              <li>Varias bodegas.</li>
+              <li>Presentaciones (caja, docena, unidad) con conversión automática.</li>
+              <li>Kardex y costo promedio.</li>
+              <li>Existencias con comprometido y disponible.</li>
+              <li>Total por producto sumando todas las bodegas.</li>
+              <li>Alertas de stock mínimo.</li>
+              <li>Traslados entre bodegas y registro de mermas.</li>
+            </ul>
+          </article>
+          <article class="tarjeta tarjeta--funcion revelar">
+            <h3>Compras</h3>
+            <ul>
+              <li>Importación de facturas electrónicas FEL de la SAT desde archivos XML o ZIP.</li>
+              <li>El sistema aprende la relación entre los productos del proveedor y su catálogo, y la reconoce en las compras siguientes.</li>
+              <li>Búsqueda de las facturas ya importadas.</li>
+            </ul>
+          </article>
+          <article class="tarjeta tarjeta--funcion revelar">
+            <h3>Cobros y crédito</h3>
+            <ul>
+              <li>Cobro en ruta por el piloto: efectivo, transferencia, depósito o cheque.</li>
+              <li>Cuenta corriente por cliente y antigüedad de saldos.</li>
+              <li>Estado de cuenta imprimible.</li>
+              <li>Anticipos y saldo a favor que se aplican solos a los envíos.</li>
+              <li>Tope de crédito y bloqueo por saldo vencido, con autorización y motivo.</li>
+              <li>Rendición del piloto, de efectivo y documentos.</li>
+              <li>Cuenta corriente del piloto.</li>
+            </ul>
+          </article>
+          <article class="tarjeta tarjeta--funcion revelar">
+            <h3>Facturación</h3>
+            <ul>
+              <li>Reporte de lo entregado y de lo que se debe facturar.</li>
+              <li>Cantidad a facturar por línea.</li>
+              <li>Exportación a Excel para la carga masiva de facturas.</li>
+              <li>Lotes que evitan facturar dos veces y que se pueden anular con motivo.</li>
+            </ul>
+          </article>
+          <article class="tarjeta tarjeta--funcion revelar">
+            <h3>Reportes</h3>
+            <ul>
+              <li>Ventas y margen contra el período anterior.</li>
+              <li>Precios especiales por cliente.</li>
+              <li>Desempeño de pilotos.</li>
+              <li>Valor del inventario, compra sugerida y rotación.</li>
+              <li>Exportación a CSV.</li>
+            </ul>
+          </article>
+          <article class="tarjeta tarjeta--funcion revelar">
+            <h3>Usuarios y seguridad</h3>
+            <ul>
+              <li>Perfil Administrador.</li>
+              <li>Perfil Piloto: solo ve sus envíos, en la pantalla “Mi ruta”.</li>
+              <li>Perfil Cliente: consulta sus envíos y lo facturado.</li>
+              <li>Bloqueo por intentos fallidos de ingreso.</li>
+              <li>Cada perfil tiene su propia pantalla de inicio.</li>
+            </ul>
+          </article>
+          <article class="tarjeta tarjeta--funcion revelar">
+            <h3>Sin instalar nada</h3>
+            <ul>
+              <li>Funciona en celular y en computadora desde el navegador.</li>
+              <li>El piloto cuenta, firma, entrega y cobra desde su teléfono.</li>
+            </ul>
+          </article>
+        </div>
+        <figure class="ilustracion revelar">
+          <img src="img/ilustracion-bodega.svg" alt="Estantes de bodega con cajas y una hoja de existencias con una marca de verificación" width="480" height="280" loading="lazy">
+        </figure>
+      </div>
+    </section>
+
+    <!-- 5. Cómo funciona -->
+    <section class="seccion" id="como-funciona" aria-labelledby="titulo-como">
+      <div class="contenedor">
+        <header class="seccion__cabecera">
+          <h2 id="titulo-como">Cómo funciona</h2>
+          <p>El recorrido de un pedido, de la bodega a la factura.</p>
+        </header>
+        <ol class="pasos revelar-grupo">
+          <li class="paso revelar">
+            <h3>Crear envío</h3>
+            <p>Se captura el pedido del cliente y la mercadería queda reservada.</p>
+          </li>
+          <li class="paso revelar">
+            <h3>Conteo y firma</h3>
+            <p>Se cuenta lo que se carga y el piloto firma en pantalla antes de salir.</p>
+          </li>
+          <li class="paso revelar">
+            <h3>En ruta</h3>
+            <p>La mercadería pasa a la bodega de tránsito del piloto, que ve su ruta en “Mi ruta”.</p>
+          </li>
+          <li class="paso revelar">
+            <h3>Entrega y cobro</h3>
+            <p>Se registra la entrega total, parcial o el rechazo, y el cobro si el cliente paga en el momento.</p>
+          </li>
+          <li class="paso revelar">
+            <h3>Liquidación y facturación</h3>
+            <p>Se liquida lo no entregado y se exporta a Excel lo que se debe facturar.</p>
+          </li>
+        </ol>
+        <figure class="ilustracion revelar">
+          <img src="img/ilustracion-ruta.svg" alt="Camión de reparto que sale de una bodega rumbo a una tienda" width="480" height="280" loading="lazy">
+        </figure>
+      </div>
+    </section>
+
+    <!-- 6. Para quién -->
+    <section class="seccion seccion--alt" id="para-quien" aria-labelledby="titulo-quien">
+      <div class="contenedor">
+        <header class="seccion__cabecera">
+          <h2 id="titulo-quien">Para quién es</h2>
+          <p>Para negocios en Guatemala que llevan mercadería a sus clientes y necesitan saber qué salió, qué se entregó y qué se cobró.</p>
+        </header>
+        <ul class="rejilla rejilla--4 revelar-grupo">
+          <li class="tarjeta revelar"><h3>Distribuidoras</h3></li>
+          <li class="tarjeta revelar"><h3>Mayoristas</h3></li>
+          <li class="tarjeta revelar"><h3>Abarroterías con reparto</h3></li>
+          <li class="tarjeta revelar"><h3>Negocios con pilotos o repartidores</h3></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 7. Implementación -->
+    <section class="seccion" id="implementacion" aria-labelledby="titulo-impl">
+      <div class="contenedor">
+        <header class="seccion__cabecera">
+          <h2 id="titulo-impl">Implementación</h2>
+          <p>Le ayudamos a empezar a trabajar con el sistema.</p>
+        </header>
+        <ul class="rejilla rejilla--4 revelar-grupo">
+          <li class="tarjeta revelar"><h3>Catálogos</h3><p>Configuración de productos, categorías, bodegas, clientes y pilotos.</p></li>
+          <li class="tarjeta revelar"><h3>Capacitación</h3><p>Capacitación del personal que va a usar el sistema.</p></li>
+          <li class="tarjeta revelar"><h3>Pruebas</h3><p>Acompañamiento durante las pruebas, antes de trabajar con datos reales.</p></li>
+          <li class="tarjeta revelar"><h3>Alojamiento</h3><p>El sistema se aloja en la nube. No necesita servidor propio.</p></li>
+        </ul>
+        <p class="nota-precio"><strong>Precio:</strong> cotice según el número de usuarios. <a href="#contacto">Solicitar cotización</a>.</p>
+      </div>
+    </section>
+
+    <!-- 8. Preguntas -->
+    <section class="seccion seccion--alt" id="preguntas" aria-labelledby="titulo-preguntas">
+      <div class="contenedor contenedor--angosto">
+        <header class="seccion__cabecera">
+          <h2 id="titulo-preguntas">Preguntas frecuentes</h2>
+        </header>
+        <div class="acordeon">
+          <details>
+            <summary>¿Necesito instalar algo?</summary>
+            <p>No. El sistema se abre desde el navegador, con un usuario y una clave.</p>
+          </details>
+          <details>
+            <summary>¿Funciona en celular?</summary>
+            <p>Sí. Las pantallas se adaptan al celular. Los pilotos lo usan para contar, firmar, entregar y cobrar.</p>
+          </details>
+          <details>
+            <summary>¿Puedo importar mis compras de la SAT?</summary>
+            <p>Sí. Se importan las facturas electrónicas FEL desde archivos XML o ZIP. El sistema aprende la relación entre los productos de cada proveedor y su catálogo, para que las siguientes compras se reconozcan solas.</p>
+          </details>
+          <details>
+            <summary>¿Emite facturas FEL?</summary>
+            <p>No. El sistema no emite facturas FEL directamente. Genera el archivo de Excel para la carga masiva en su herramienta de facturación, y registra los lotes para no facturar dos veces. Un lote se puede anular con motivo.</p>
+          </details>
+          <details>
+            <summary>¿Mis datos están seguros?</summary>
+            <p>El acceso es con usuario y clave, según el perfil. Cada piloto ve solo sus envíos y cada cliente solo lo suyo. Se bloquea el ingreso tras varios intentos fallidos. Las copias de seguridad de la base de datos se programan en el alojamiento.</p>
+          </details>
+          <details>
+            <summary>¿Qué pasa si un cliente no recibe todo?</summary>
+            <p>Se registra una entrega parcial o un rechazo. Lo que no se entregó se liquida como mercadería buena, dañada o faltante, y el faltante se cobra al piloto. El cliente solo debe lo que recibió.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Contacto -->
+    <section class="seccion" id="contacto" aria-labelledby="titulo-contacto">
+      <div class="contenedor contenedor--angosto">
+        <header class="seccion__cabecera">
+          <h2 id="titulo-contacto">Solicitar demostración</h2>
+          <p>Cuéntenos sobre su negocio. Al enviar, se prepara un mensaje de correo o de WhatsApp con sus datos. Esta página no guarda ni envía nada por sí sola.</p>
+          <p>También puede escribir a <a href="mailto:smailymarroquin@contasdhs.com">smailymarroquin@contasdhs.com</a> o llamar y escribir por WhatsApp al <a href="tel:+50240503132">+502 4050 3132</a> (<a href="https://wa.me/50240503132" target="_blank" rel="noopener">abrir WhatsApp</a>).</p>
+        </header>
+        <form class="formulario" id="formulario" novalidate>
+          <div class="campo">
+            <label for="nombre">Nombre <span class="req" aria-hidden="true">*</span></label>
+            <input id="nombre" name="nombre" type="text" autocomplete="name" required aria-describedby="error-nombre">
+            <p class="error" id="error-nombre" role="alert"></p>
+          </div>
+          <div class="campo">
+            <label for="empresa">Empresa <span class="req" aria-hidden="true">*</span></label>
+            <input id="empresa" name="empresa" type="text" autocomplete="organization" required aria-describedby="error-empresa">
+            <p class="error" id="error-empresa" role="alert"></p>
+          </div>
+          <div class="campo">
+            <label for="telefono">Teléfono <span class="req" aria-hidden="true">*</span></label>
+            <input id="telefono" name="telefono" type="tel" autocomplete="tel" inputmode="tel" required aria-describedby="error-telefono">
+            <p class="error" id="error-telefono" role="alert"></p>
+          </div>
+          <div class="campo">
+            <label for="correo">Correo electrónico <span class="req" aria-hidden="true">*</span></label>
+            <input id="correo" name="correo" type="email" autocomplete="email" required aria-describedby="error-correo">
+            <p class="error" id="error-correo" role="alert"></p>
+          </div>
+          <div class="campo">
+            <label for="pilotos">Número de pilotos</label>
+            <input id="pilotos" name="pilotos" type="number" min="0" max="999" step="1" inputmode="numeric" aria-describedby="error-pilotos">
+            <p class="error" id="error-pilotos" role="alert"></p>
+          </div>
+          <div class="campo campo--ancho">
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" rows="4"></textarea>
+          </div>
+          <div class="campo campo--ancho">
+            <button class="boton boton--primario" type="submit">Preparar mensaje</button>
+            <p class="req-nota"><span aria-hidden="true">*</span> Campos obligatorios.</p>
+          </div>
+        </form>
+        <div class="resultado" id="resultado" hidden tabindex="-1">
+          <h3>Su mensaje está listo</h3>
+          <p>Elija cómo enviarlo. Se abrirá su aplicación de correo o WhatsApp con el texto ya escrito.</p>
+          <div class="botones">
+            <a class="boton boton--primario" id="enlace-correo" href="#contacto">Enviar por correo</a>
+            <a class="boton boton--secundario" id="enlace-whatsapp" href="#contacto" target="_blank" rel="noopener">Enviar por WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 10. Pie -->
+  <footer class="pie">
+    <div class="contenedor pie__fila">
+      <p class="pie__nombre"><strong>Ruta Fortaleza</strong> · Sistema de distribución, inventario y envíos</p>
+      <nav aria-label="Pie de página">
+        <ul class="pie__enlaces">
+          <li><a href="#funciones">Funciones</a></li>
+          <li><a href="#preguntas">Preguntas</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+          <li><a href="#inicio">Volver arriba</a></li>
+        </ul>
+      </nav>
+      <p class="pie__derechos">© <span id="anio">2026</span> Ruta Fortaleza. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+</body>
+</html>

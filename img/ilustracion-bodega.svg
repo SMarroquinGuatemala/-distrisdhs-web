@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 280" role="img" aria-labelledby="t d">
+  <title id="t">Estantes de bodega con cajas y una lista de existencias</title>
+  <desc id="d">Ilustración: estantes con cajas y una hoja con filas de existencias y una marca de verificación.</desc>
+  <style>
+    .fondo{fill:#e6f4f1}.estante{fill:none;stroke:#0f766e;stroke-width:5;stroke-linecap:round}.caja{fill:#f2b84b;stroke:#8a5a00;stroke-width:2}
+    .caja2{fill:#7dd3c8;stroke:#0f766e;stroke-width:2}.hoja{fill:#fff;stroke:#0f766e;stroke-width:3}.linea{fill:#b9dcd5}.ok{fill:none;stroke:#15803d;stroke-width:6;stroke-linecap:round;stroke-linejoin:round}
+    @media (prefers-color-scheme:dark){.fondo{fill:#12302d}.estante{stroke:#2dd4bf}.hoja{fill:#1b2a30;stroke:#2dd4bf}.linea{fill:#2b4a50}.ok{stroke:#4ade80}.caja2{fill:#115e59;stroke:#2dd4bf}}
+  </style>
+  <rect class="fondo" width="480" height="280" rx="18"/>
+  <path class="estante" d="M30 40v210M250 40v210M30 110h220M30 180h220M30 250h220"/>
+  <rect class="caja" x="46" y="66" width="50" height="40"/><rect class="caja2" x="104" y="76" width="40" height="30"/><rect class="caja" x="152" y="62" width="60" height="44"/>
+  <rect class="caja2" x="46" y="140" width="60" height="36"/><rect class="caja" x="116" y="128" width="46" height="48"/><rect class="caja2" x="172" y="146" width="50" height="30"/>
+  <rect class="caja" x="50" y="210" width="44" height="36"/><rect class="caja" x="102" y="214" width="44" height="32"/><rect class="caja2" x="158" y="204" width="60" height="42"/>
+  <rect class="hoja" x="290" y="40" width="160" height="200" rx="10"/>
+  <rect class="linea" x="308" y="62" width="70" height="10" rx="5"/>
+  <rect class="linea" x="308" y="96" width="124" height="9" rx="4"/><rect class="linea" x="308" y="120" width="104" height="9" rx="4"/>
+  <rect class="linea" x="308" y="144" width="118" height="9" rx="4"/><rect class="linea" x="308" y="168" width="90" height="9" rx="4"/>
+  <path class="ok" d="M340 210l14 14 30-32"/>
+</svg>
