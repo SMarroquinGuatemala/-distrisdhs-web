@@ -1,4 +1,4 @@
-# Sitio promocional de Ruta Fortaleza
+# Sitio promocional de ruta-sdhs
 
 Página de presentación (landing page) del sistema de distribución, inventario y envíos. Es HTML, CSS y JavaScript sin dependencias, sin compilación, sin CDN y sin fuentes externas.
 
@@ -31,7 +31,7 @@ Todas las rutas son relativas, así que funciona en cualquier carpeta. Si la sub
 
 ## Qué personalizar
 
-1. **Nombre del producto.** El nombre de trabajo es "Ruta Fortaleza". Busque y reemplace ese texto en `index.html` (título, descripciones, logo, pie, `aria-label`) y cambie la constante `NOMBRE_PRODUCTO` al inicio de `sitio.js`. También está en `img/logo.svg` (etiqueta `<title>`).
+1. **Nombre del producto.** El nombre es "ruta-sdhs" y los derechos son de SDHS Software Development and Hardware Solutions. Para cambiar el nombre, busque y reemplace ese texto en `index.html` (título, descripciones, logo, pie, `aria-label`) y cambie la constante `NOMBRE_PRODUCTO` al inicio de `sitio.js`. También está en `img/logo.svg` (etiqueta `<title>`).
 2. **Datos de contacto.** Al inicio de `sitio.js`:
    - `CORREO_VENTAS`: `smailymarroquin@contasdhs.com`.
    - `WHATSAPP_NUMERO`: `50240503132` (+502 4050 3132). Si cambia, actualice también la línea de contacto directo en `index.html`. Use el código de país y el número, sin `+`, espacios ni guiones.
