@@ -1,8 +1,8 @@
-/* Ruta Fortaleza: comportamiento de la página promocional.
+/* ruta-sdhs: comportamiento de la página promocional.
    Sin dependencias. No envía datos a ningún servidor. */
 
 /* ====== DATOS QUE DEBE CAMBIAR ====== */
-const NOMBRE_PRODUCTO = "Ruta Fortaleza";      // Nombre de trabajo del producto
+const NOMBRE_PRODUCTO = "ruta-sdhs";      // Nombre del producto
 const CORREO_VENTAS = "smailymarroquin@contasdhs.com";
 const WHATSAPP_NUMERO = "50240503132";         // Código de país + número, sin signos
 /* ==================================== */
